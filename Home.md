@@ -4,7 +4,7 @@ In this wiki we will explain certain aspects of the usage of **LoMo**. The wiki 
 **LoMo** is an open source tool for analyzing lock filling processes. Beside the filling time, the forces acting on the ship in longitudinal direction are computed. **LoMo** is developed at the [Federal Waterways Engineering and Research Institute](http://www.baw.de/). It is based on the one-dimensional shallow water equations and allows the simulation of a lock filling  process to determine the forces acting on the vessel due to different hydraulic conditions. The numerical core is described in detail by [Belzner et al.&nbsp;(2018)](#references). **LoMo** is used in early  planning  stages,  but  also  for  the  assessment  of  small  constructional changes in the final planning of a new lock chamber.
 
 ## How to use?
-Details on the installation of **LoMo** are given in the [README](../../blob/master/README.md). Information on setting up a new simulation can be found [[here|Getting started]].
+Details on the installation of **LoMo** are given in the [README](../../blob/master/README.md). Afterwards, you can read our information on [[getting started|Getting started]].
 
 ## References
 Belzner, F., Simons, F. & Thorenz, C. (2018): 'An application-oriented model for lock filling processes',
