@@ -1,7 +1,33 @@
-Here we will explain the necessary steps to setup a new simulation.
+Here we will explain the necessary steps to setup a new simulation. When starting **LoMo** a default case is loaded. It is necessary to adjust all parameters to fit the own use case.
 
-Compare results
+## Parameters
+All parameters which are necessary for a **LoMo** case are devided in four different sections. A new simulation can be set up by going over the parameter sections from top to bottom. A tooltip with addtional information is shown if you move and hold the mouse cursor on a parameter name.
 
-Export data
+For simple data types, data can be entered directly into the form. Click the `...` button to show a popup window with table data. The window will disapper when you click somewhere else on screen. The window can also be dettached from the **LoMo** main window by dragging it. A dettached window has to be closed manually by clicking the `x` button in the upper left corner. To edit a table value, double click on the value. You have to confirm your input by pressing the `Return` key. To cancel input, just click somewhere else in the pop window. Using the `Add` button, a new row is appended to the table. When a value is entered in the first column, the table is sorted automatically. This simplifies inserting a new row at any position in the table. With the 'Delete' button, the highlighted row is deleted.
 
-XML case files
+### Lock chamber & ship
+In the first section the lock chamber and water levels are discribed. In addition the ship size and position is given by defining the cross section area displaced by the ship for different positions in the longitudinal direction of the chamber.
+
+### Filling
+The filling type is selected in the `Settings > Filling type` menu. The following filling types are available:
+* Rectangular sluice gate
+* Segment gate (Opening velocity)
+* Segment gate (Opening angle)
+* Generic gate
+* Prescribed flow rate
+
+Depending on the chosen filling type, different parameters have to be given. The two different `Segment gate` types are the same beside the difinition of the `A*mue` values. The `Prescribed flow rate` type allows to define a time dependent mass and momentum flux for each computational node. However, this type is work in progress and should not be used, yet. Please contact us, if you have questions concerning this filling type.
+
+### Numeric parameters
+In this section parameters can be defined which influence the numerical solution of the shallow water equations. 
+
+### Miscellaneous
+Here you can define an author name and a description of the **LoMo** case. The data is used when [[exporting images and results|Export data]].
+
+## Simulation
+The simulation is started by clicking the `Calc` button or by pressing the `Return` key when you are editing a simple data type. When the simulation is finished an ouput is shown in the console section of the **LoMo** GUI.
+
+## Save and export
+You should always remember to save your current case to an [[XML case file]]. Otherwise all data is lost when exiting **LoMo**. 
+
+In addition the current chart can be exported to image file and the results can be exported to plain text files. See '[[Export data]]' for more details.
