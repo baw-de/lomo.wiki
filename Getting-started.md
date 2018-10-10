@@ -6,7 +6,7 @@ All parameters which are necessary for a **LoMo** case are devided in four diffe
 For simple data types, data can be entered directly into the form. For complex data types, click the `...` button to show a popup window with table data. The window will disapper when you click somewhere else on screen. The window can also be dettached from the **LoMo** main window by dragging it. A dettached window has to be closed manually by clicking the `x` button in the upper left corner. To edit a table value, double click on the value. You have to confirm your input by pressing the `Return` key. To cancel input, just click somewhere else in the pop window. Using the `Add` button, a new row is appended to the table. When a value is entered in the first column, the table is sorted automatically. This simplifies inserting a new row at any position in the table. With the `Delete` button, the highlighted row is deleted.
 
 ### Lock chamber & ship
-In the first section the lock chamber and water levels are discribed. In addition the ship size and position is given by defining the cross section area displaced by the ship for different positions in the longitudinal direction of the chamber.
+In the first section the lock chamber and water levels are discribed. In addition the ship size and position is given by defining the cross section area displaced by the ship for different positions in the longitudinal direction of the chamber. In the simulation, the displaced cross section at each computational node is found by linear interpolation from the given data.
 
 ### Filling
 The filling type is selected in the `Settings > Filling type` menu. The following filling types are available:
