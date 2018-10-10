@@ -25,7 +25,7 @@ In this section parameters can be defined which influence the numerical solution
 Here you can define an author name and a description of the **LoMo** case. The data is used when [[exporting images and results|Export data]].
 
 ## Simulation
-The simulation is started by clicking the `Calc` button or by pressing the `Return` key when you are editing a simple data type. When the simulation is finished an ouput is shown in the console section of the **LoMo** GUI.
+The simulation is started by clicking the `Calc` button or by pressing the `Return` key when you are editing a simple data type. When the simulation is finished an ouput is shown in the console section of the **LoMo** GUI. The results can be [[compared with results from previous simulations or imported data|Compare results]].
 
 ## Save and export
 You should always remember to save your current case to an [[XML case file]]. Otherwise all data is lost when exiting **LoMo**. 
