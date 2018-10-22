@@ -1,7 +1,7 @@
 Here we will explain the necessary steps to setup a new simulation. When starting **LoMo** a default case is loaded. It is necessary to adjust all parameters to fit the own use case.
 
 ## Parameters
-All parameters which are necessary for a **LoMo** case are devided in four different sections. A new simulation can be set up by going over the parameter sections from top to bottom. A tooltip with addtional information is shown if you move and hold the mouse cursor on a parameter name.
+All parameters which are necessary for a **LoMo** case are devided in four different sections. A new simulation can be set up by going over the parameter sections from top to bottom. A tooltip with addtional information is shown if you move and hold the mouse cursor on a parameter name. A full list of all parameters and their discription can be found can be found in the `Help > Parameters` menu.
 
 For simple data types, data can be entered directly into the form. For complex data types, click the `...` button to show a popup window with table data. The window will disapper when you click somewhere else on screen. The window can also be dettached from the **LoMo** main window by dragging it. A dettached window has to be closed manually by clicking the `x` button in the upper left corner. To edit a table value, double click on the value. You have to confirm your input by pressing the `Return` key. To cancel input, just click somewhere else in the pop window. Using the `Add` button, a new row is appended to the table. When a value is entered in the first column, the table is sorted automatically. This simplifies inserting a new row at any position in the table. With the `Delete` button, the highlighted row is deleted.
 
