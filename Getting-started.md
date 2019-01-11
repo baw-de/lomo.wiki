@@ -14,9 +14,9 @@ The filling type is selected in the `Settings > Filling type` menu. The followin
 * Segment gate (Opening velocity)
 * Segment gate (Opening angle)
 * Generic gate
-* Prescribed flow rate
+* [[Custom sources from file|Custom sources]]
 
-Depending on the chosen filling type, different parameters have to be given. The two different `Segment gate` types are the same beside the definition of the `A*mue` values. The `Prescribed flow rate` type allows to define a time dependent mass and momentum flux for each computational node. However, this type is work in progress and should not be used, yet. Please contact us, if you have questions concerning this filling type.
+Depending on the chosen filling type, different parameters have to be given. The two different `Segment gate` types are the same beside the definition of the `A*mue` values. The `Custom sources from file` type allows to define time dependent mass and momentum sources anywhere in the lock chamber. 
 
 ### Numeric parameters
 In this section parameters can be defined which influence the numerical solution of the shallow water equations. 
