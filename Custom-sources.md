@@ -1,6 +1,9 @@
-WORK IN PROGRESS
-***
+With the custom source filling types it is possible to define arbitrary sources in the lock chamber. Each source is defined by the position on longitudinal chamber axis, its length of influence and a momentum factor. The length of influence determines which computational nodes are influenced by the source. The given source over time is distributed to all nodes which lay inside the range `position ± lengthOfInfluence/2`. The momentum factor determines the longitudinal momentum which enters the chamber in the source region together with the volume flux. It can be used to condsider nozzles which are perpendicular or in an angle to the chamber axis.
+
+The custom sources can be either defined in the **LoMo** GUI using the `Custom sources from file` filling type or with the `Custom sources API` filling type which is available only as an API to **LoMo** or as XML element in the [[XML case file]].
+
 ## Custom sources from file
+This filling type allows to load a file containing the position, length of influence and momentum factor and the volume flux over time for each source in the chamber. All data has to be provided in a plain text file and delimited by spaces.
 
 ### File format
 
@@ -22,3 +25,21 @@ WORK IN PROGRESS
     ...
 
 ## Custom sources (API)
+The filling type `Custom sources (API)` is not available directly in the **LoMo** GUI, but available in the Java API of **LoMo**. The filling type can be initiated by the class [CustomSourceFillingType](/src/main/java/de/baw/lomo/core/data/CustomSourceFillingType.java). An object of this type provides the `addSource` method. A new source is constructed from the [CustomSource](/src/main/java/de/baw/lomo/core/data/CustomSource.java) class. 
+
+The `Custom sources (API)` filling type is available as XML element which can be added to the [[XML case file]]:
+
+    <customSourceFillingType>
+        <source>
+            <lengthOfInfluence>0.0</lengthOfInfluence>
+            <momentumFactor>0.0</momentumFactor>
+            <position>1.0</position>
+            <sourceLookup>
+                <entry key="0.0">1.0</entry>
+                <entry key="500.0">2.0</entry>
+            </sourceLookup>
+        </source>
+        ...
+    </customSourceFillingType>
+
+Please contact us, if you need further information on custom sources.
