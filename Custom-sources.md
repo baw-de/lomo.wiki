@@ -33,7 +33,7 @@ See [Headless](../blob/master/src/main/java/de/baw/lomo/Headless.java) for an ex
 ...
 CustomSourceFillingType myFillingType = new CustomSourceFillingType();
 CustomSource source = new CustomSource(1.0, 1.0, 0.0);
-source.setData(new double[] {1.0, 2.0, 3.0}, new double[] {0.0 5.0 10.0});
+source.setData(new double[] {1.0, 2.0, 3.0}, new double[] {0.0, 5.0, 10.0});
 myFillingType.addSource(source);
 data.setFillingType(myFillingType)
 ...
