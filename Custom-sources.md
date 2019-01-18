@@ -27,6 +27,18 @@ This filling type allows to load a file containing the position, length of influ
 ## Custom sources (API)
 The filling type `Custom sources (API)` is not available directly in the **LoMo** GUI, but in the Java API of **LoMo**. The filling type can be initiated by the class [CustomSourceFillingType](../blob/master/src/main/java/de/baw/lomo/core/data/CustomSourceFillingType.java). An object of this type provides the `addSource` method. A new source is constructed from the [CustomSource](../blob/master/src/main/java/de/baw/lomo/core/data/CustomSource.java) class. 
 
+See [Headless](../blob/master/src/main/java/de/baw/lomo/Headless.java) for an example on how to run **LoMo** without GUI.
+
+```java
+...
+CustomSourceFillingType myFillingType = new CustomSourceFillingType();
+CustomSource source = new CustomSource(1.0, 1.0, 0.0);
+source.setData(new double[] {1.0, 2.0, 3.0}, new double[] {0.0 5.0 10.0});
+myFillingType.addSource(source);
+data.setFillingType(myFillingType)
+...
+```
+
 The `Custom sources (API)` filling type is available as XML element which can be added to the [[XML case file]]:
 
     <customSourceFillingType>
