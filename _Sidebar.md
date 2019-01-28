@@ -1,3 +1,4 @@
+# LoMo
 * [[Home]]
 * [[Getting started]]
 * [[Compare results]]
