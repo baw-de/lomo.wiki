@@ -49,6 +49,7 @@ The `Custom sources (API)` filling type is available as XML element which can be
             <sourceLookup>
                 <entry key="0.0">1.0</entry>
                 <entry key="500.0">2.0</entry>
+                ...
             </sourceLookup>
         </source>
         ...
