@@ -1,4 +1,4 @@
-# LoMo
+# LoMo Wiki
 * [[Home]]
 * [[Getting started]]
 * [[Compare results]]
