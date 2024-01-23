@@ -11,7 +11,7 @@ You can contact us via [E-mail](mailto:lomo@baw.de).
 
 ## References
 Belzner, F., Simons, F. & Thorenz, C. (2018): 'An application-oriented model for lock filling processes',
-Proceedings of the 34th PIANC World Congress 2018, Panama. [PDF](https://coms.events/pianc-panama/data/full_papers/full_paper_183.pdf)
+Proceedings of the 34th PIANC World Congress 2018, Panama. [PDF](https://hdl.handle.net/20.500.11970/107576)
 
 ## Disclaimer
 **LoMo** is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
