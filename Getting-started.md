@@ -9,7 +9,7 @@ For simple data types, data can be entered directly into the form. For complex d
 In the first section the lock chamber and water levels are discribed. In addition the ship size and position is given by defining the cross section area displaced by the ship for different positions in the longitudinal direction of the chamber. In the simulation, the displaced cross section at each computational node is found by linear interpolation from the given data. Finally, bounds for the computation of the ship force can be defined. This is useful, if the chamber is occupied by multiple ships and only the forces acting on one ship should be computed. If `NaN` is given the bounds are set to zero and chamber length, respectively.
 
 ### Filling
-**LoMo** supports filling via one or multiple filling elements. The filling elements can be added, copied or deleted in the `Edit` menu. To change the type of a filling element, first add the element with the correct type with `Edit > Add filling element`. Afterwards select the old filling element from the dropdown `Filling element` in the parameters list and select `Edit > Delete filling element`.
+**LoMo** supports filling via one or multiple filling elements. The filling type is selected from the `Edit > Select filling type` menu. Adding a new filling element with `Edit > Add filling element` will copy the currently selected filling element. To delete the currently selected filling element choose `Edit > Delete filling element`.
 
 The following filling types are available:
 * Rectangular sluice gate
