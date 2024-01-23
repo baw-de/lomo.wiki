@@ -6,6 +6,9 @@ In this wiki we will explain certain aspects of the usage of **LoMo**. The wiki 
 ## How to use?
 Details on the installation of **LoMo** are given in the [README](../blob/master/README.md). Afterwards, you can read our information on [[getting started|Getting started]].
 
+## Need help?
+You can contact us via [E-mail](mailto:lomo@baw.de).
+
 ## References
 Belzner, F., Simons, F. & Thorenz, C. (2018): 'An application-oriented model for lock filling processes',
 Proceedings of the 34th PIANC World Congress 2018, Panama. [PDF](https://coms.events/pianc-panama/data/full_papers/full_paper_183.pdf)
